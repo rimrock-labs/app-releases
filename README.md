@@ -18,6 +18,9 @@ To receive release notifications, select **Watch > Custom > Releases** on GitHub
 
 ## Publishing a release
 
+For agents publishing from an app's source repository, follow
+[the cross-repository publishing instructions](AGENTS.md).
+
 For maintainers with write access:
 
 1. Commit and push this repository's documentation before creating the first
